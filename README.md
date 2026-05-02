@@ -1,7 +1,6 @@
 # Job-Recommendation-System
 Ensemble Models and Feature Engineering Course Project
 
-# 💼 Job Recommendation System
 
 A content-based job recommendation system that matches candidates to the top 5 most relevant job openings based on their skills, using **TF-IDF vectorization** and **Cosine Similarity**.
 
